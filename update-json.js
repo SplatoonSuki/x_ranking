@@ -1,7 +1,7 @@
 (async () => {
   const fs = require("fs");
 
-  const currentSeason = 18;
+  const currentSeason = 17;
 
   const [eria_new, yagura_new, hoko_new, asari_new
   ] = await Promise.all([
