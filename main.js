@@ -1,6 +1,6 @@
 import { normalizeUrl, normalizeAlias, scopeToCharger } from './utils.js';
 
-const currentSeason = 17
+const currentSeason = 18
 
 // 同じシーズン・ルールのJSONを何度もfetchしないようにキャッシュする
 const dataCache = {};
